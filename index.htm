@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .card{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        margin: 20px auto;
+        max-width: 200px;
+        height: 200px;
+        border: 1px solid #999;
+        border-radius: 10px;
+    }
+    .cardjs{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin: 20px auto;
+        max-width: 200px;
+        height: 250px;
+        border: 1px solid #999;
+        border-radius: 10px;
+        text-align: center;
+        img{
+            width: 100px;
+            border-radius: 50%;
+        }
+    }
+</style>
+<body>
+    <div class="card">
+        <input id="ad" type="text" placeholder="Ad">
+        <input id="yas" type="number" placeholder="Yas">
+        <input id="mail" type="mail" placeholder="Mail">
+        <textarea id="haqqinda" placeholder="Haqqinda"></textarea>
+        <button onclick="btn()">Login</button>
+    </div>
+
+    <div class="cardjs">
+        <img src="https://images.squarespace-cdn.com/content/v1/6034f2c226ec817724dced7b/1615997238434-Q9X9UEN0EUCNLEK5NDTH/heatheravatarPP.png" alt="sa" />
+        <p id="adyaz"></p>
+        <p id="yasyaz"></p>
+        <p id="mailyaz"></p>
+        <p id="haqqindayaz"></p>
+    </div>
+
+    <script>
+        function btn() {
+            let ad = document.getElementById("ad").value;
+            document.getElementById("adyaz").innerText ="Ad: " + ad;
+            let yas = document.getElementById("yas").value;
+            document.getElementById("yasyaz").innerText = "Yas: " + yas;
+            let mail = document.getElementById("mail").value;
+            document.getElementById("mailyaz").innerText ="Mail: " + mail;
+            let haqqinda = document.getElementById("haqqinda").value;
+            document.getElementById("haqqindayaz").innerText = "Haqqinda: " + haqqinda;
+        }
+    </script>
+</body>
+</html>
